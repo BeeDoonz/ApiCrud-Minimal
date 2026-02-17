@@ -83,6 +83,7 @@ Pacotes NuGet necessários (instalados via CLI ou na biblioteca NuGet Services:
 
 ## Entity Framework Core
 ``` csharp
+// Execute no CLI (terminal da IDE)
 dotnet add package Microsoft.EntityFrameworkCore --version 10.0.0
 dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 10.0.0
 dotnet add package Microsoft.EntityFrameworkCore.Design --version 10.0.0
