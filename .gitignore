@@ -1,0 +1,20 @@
+﻿# SQLite - IGNORAR DADOS LOCAIS
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# IDEs
+.idea/
+.vs/
+*.sln.iml
+
+# Configs locais
+appsettings.Development.json
