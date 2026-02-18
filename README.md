@@ -1,6 +1,6 @@
 # API CRUD MINIMAL - .NET 10
 
-API RESTful completa com **Minimal APIs**, **Entity Framework Core 10**, **SQLite** e **Swagger**.
+API REST com **Minimal APIs**, **Entity Framework Core 10**, **SQLite** e **Swagger**.
 Projeto demonstrando padrões modernos de desenvolvimento .NET com arquitetura enxuta e boas práticas.
 
 --- 
